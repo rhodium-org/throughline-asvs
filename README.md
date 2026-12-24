@@ -9,6 +9,25 @@ This repository holds no code. It is a directory of small YAML items with perman
 UIDs, validated by `tl check`. Consumers import it under a namespace and reference
 its clauses as `asvs:SR-0001`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a requirement:** find its number (`attrs.source_ref`, such as `V1.1.1`) in
+  [OWASP ASVS 5.0.0](https://github.com/OWASP/ASVS).
+- **Sharing your copy:** the requirement text is under CC BY-SA 4.0. If you share a
+  changed version, it must be under the same licence. See [NOTICE](NOTICE).
+- **Using v4.0.3:** copy the `release/v4` branch, and run `tl migrate` in your copy before
+  you ratify.
+
 ## Status
 
 This branch (`main`) is the **complete v5.0.0 edition** —
